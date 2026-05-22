@@ -1,0 +1,88 @@
+.stat-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.stat-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.stat-icon {
+  font-size: 32px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.stat-info {
+  flex: 1;
+}
+
+.stat-title {
+  color: #999;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.stat-card-blue {
+  border-left-color: #007bff;
+}
+
+.stat-card-blue .stat-value {
+  color: #007bff;
+}
+
+.stat-card-green {
+  border-left-color: #28a745;
+}
+
+.stat-card-green .stat-value {
+  color: #28a745;
+}
+
+.stat-card-purple {
+  border-left-color: #667eea;
+}
+
+.stat-card-purple .stat-value {
+  color: #667eea;
+}
+
+.stat-card-orange {
+  border-left-color: #fd7e14;
+}
+
+.stat-card-orange .stat-value {
+  color: #fd7e14;
+}
+
+@media (max-width: 768px) {
+  .stat-card {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .stat-icon {
+    font-size: 24px;
+  }
+
+  .stat-value {
+    font-size: 22px;
+  }
+}
